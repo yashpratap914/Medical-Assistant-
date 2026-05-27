@@ -1,6 +1,5 @@
 # 📅 AI Medical Assistant Chatbot — RAG-based Application
 
-![Medical Assistant Thumbnail](./assets/medicalAssistant.png)
 
 > 🗂️ **Architecture PDF:** [View Architecture](./assets/MedicalAssistant.pdf)
 
